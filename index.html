@@ -15,25 +15,35 @@
                     <img src="anh.jpg" alt="Nguyễn Trọng Tuấn">
                 </div>
                 <h2>Nguyễn Trọng Tuấn</h2>
-                <p class="tagline">Sinh viên năm 4 Công nghệ thông tin, Trường Đại học Sư phạm Hà Nội. Tìm vị trí Data Analyst / Data Engineer Intern tại Hà Nội.</p>
+                <p class="tagline">DATA ANALYST / DATA ENGINEER INTERN</p>
+                <button type="button" class="download-cv" onclick="window.print()"><i class="fa-solid fa-file-arrow-down"></i> Tải CV (PDF)</button>
             </div>
             <div class="sidebar-block">
                 <h3><i class="fa-solid fa-address-book"></i> Liên hệ</h3>
                 <ul class="contact-info">
-                    <li><i class="fa-solid fa-user"></i> Nam</li>
-                    <li><i class="fa-solid fa-phone"></i> 0975120205</li>
-                    <li><i class="fa-solid fa-envelope"></i> tuannguyentrong1202@gmail.com</li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:0975120205">0975120205</a></li>
+                    <li><i class="fa-solid fa-envelope"></i> <a class="contact-email" href="mailto:tuannguyentrong1202@gmail.com">tuannguyentrong1202@gmail.com</a></li>
                     <li><i class="fa-solid fa-location-dot"></i> Đống Đa, Hà Nội</li>
-                    <li><i class="fa-brands fa-github"></i> <a href="https://github.com/trongtuan-io">github.com/trongtuan-io</a></li>
+                    <li><i class="fa-brands fa-github"></i> <a href="https://github.com/trongtuan-io" target="_blank" rel="noopener noreferrer">github.com/trongtuan-io</a></li>
                 </ul>
             </div>
             <div class="sidebar-block">
                 <h3><i class="fa-solid fa-gear"></i> Kỹ năng chuyên môn</h3>
                 <div class="skills-container">
-                    <h4>Phân tích &amp; xử lý dữ liệu:</h4>
+                    <h4>Phân tích dữ liệu:</h4>
                     <ul>
-                        <li>SQL, Python</li>
+                        <li>SQL, Python (Pandas)</li>
                         <li>Power BI / DAX, Tableau, Excel</li>
+                    </ul>
+                    <h4>CSDL &amp; mô hình hoá:</h4>
+                    <ul>
+                        <li>MySQL, SQLite</li>
+                        <li>ER / Star Schema, Migration</li>
+                    </ul>
+                    <h4>Lập trình &amp; công cụ:</h4>
+                    <ul>
+                        <li>Java, REST API, Git/GitHub</li>
+                        <li>Đang học: Docker, Airflow, dbt</li>
                     </ul>
                     <h4>Khác:</h4>
                     <ul>
@@ -45,7 +55,7 @@
         <main class="right-column">
             <section class="content-section">
                 <h2><i class="fa-solid fa-bullseye"></i> Mục tiêu nghề nghiệp</h2>
-                <p class="objective-text">Sinh viên năm 4 ngành Công nghệ thông tin tại Trường Đại học Sư phạm Hà Nội, tìm cơ hội thực tập Data Analyst / Data Engineer Intern tại Hà Nội. Tôi muốn áp dụng kỹ năng SQL, Python, Power BI/DAX, Tableau và Excel vào bài toán dữ liệu thực tế, đồng thời học quy trình làm việc, kiểm thử và trình bày kết quả trong môi trường doanh nghiệp.</p>
+                <p class="objective-text">Sinh viên năm 4 ngành Công nghệ thông tin tại Trường Đại học Sư phạm Hà Nội, tìm cơ hội thực tập Data Analyst / Data Engineer Intern tại Hà Nội. Tôi muốn áp dụng SQL, Python, Power BI/DAX và kỹ năng mô hình hoá dữ liệu vào bài toán thực tế, đồng thời học quy trình làm việc, kiểm thử và trình bày kết quả trong môi trường doanh nghiệp.</p>
             </section>
             <section class="content-section">
                 <h2><i class="fa-solid fa-graduation-cap"></i> Học vấn</h2>
@@ -54,32 +64,33 @@
                     <div class="details">
                         <h3>Trường Đại học Sư phạm Hà Nội</h3>
                         <p class="sub-title">Ngành Công nghệ thông tin - Sinh viên năm 4</p>
+                        <p class="note">Dự kiến tốt nghiệp 06/2027</p>
                     </div>
                 </div>
             </section>
             <section class="content-section">
                 <h2><i class="fa-solid fa-diagram-project"></i> Dự án nổi bật</h2>
                 <div class="timeline-item">
-                    <div class="time">Dự án ứng dụng</div>
+                    <div class="time">Dự án 1</div>
                     <div class="details">
-                        <h3>App quản lý nhân viên, chấm công sinh trắc học</h3>
-                        <p class="sub-title">Ứng dụng quản lý nhân viên và chấm công sinh trắc học</p>
+                        <h3>Hệ thống Quản lý Nhân sự &amp; Chấm công (Android Java · PHP REST API · MySQL) — Trưởng nhóm</h3>
+                        <p class="sub-title">Repo: <a class="repo-link" href="https://github.com/trongtuan-io/employee-management-app" target="_blank" rel="noopener noreferrer">employee-management-app</a></p>
                         <ul>
-                            <li>Xây dựng chức năng quản lý nhân viên và chấm công sinh trắc học.</li>
-                            <li>Kiểm thử được thực hiện trên dữ liệu demo.</li>
-                            <li>Repo: <a href="https://github.com/trongtuan-io/employee-management-app">employee-management-app</a></li>
+                            <li>Thiết kế CSDL 28 bảng (17 migration) cho nhân sự, chấm công, lương 4 trạng thái và audit log.</li>
+                            <li>Xây dựng REST API phân quyền Role × Department; nhập Excel/CSV theo transaction, rollback khi lỗi và xuất CSV.</li>
+                            <li>Xác thực khuôn mặt 360 độ bằng ML Kit + FaceNet TFLite, vân tay Android Keystore và GPS; 31 unit test, dữ liệu 4 tháng.</li>
                         </ul>
                     </div>
                 </div>
                 <div class="timeline-item">
-                    <div class="time">Dự án dữ liệu</div>
+                    <div class="time">Dự án 2</div>
                     <div class="details">
-                        <h3>Phân tích khách hàng Olist</h3>
-                        <p class="sub-title">Phân tích RFM, cohort và báo cáo Power BI</p>
+                        <h3>Phân tích khách hàng Olist (SQL · Python · Power BI)</h3>
+                        <p class="sub-title">Repo: <a class="repo-link" href="https://github.com/trongtuan-io/olist-customer-analytics" target="_blank" rel="noopener noreferrer">olist-customer-analytics</a></p>
                         <ul>
-                            <li>Phân tích khách hàng theo RFM và cohort trên dữ liệu Olist.</li>
-                            <li>Trình bày kết quả bằng Power BI.</li>
-                            <li>Repo: <a href="https://github.com/trongtuan-io/olist-customer-analytics">olist-customer-analytics</a></li>
+                            <li>Làm sạch khoảng 100.000 đơn hàng từ 9 bảng gốc và mô hình hoá theo Star Schema.</li>
+                            <li>Phân tích RFM và Cohort Retention bằng SQL/Python, trực quan hoá bằng Power BI DAX.</li>
+                            <li>Rút ra insight về tỉ lệ mua lại và nhóm khách hàng đóng góp doanh thu chính.</li>
                         </ul>
                     </div>
                 </div>
